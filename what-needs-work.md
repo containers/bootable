@@ -5,7 +5,7 @@ layout: page
 
 ## What needs work?
 
-Broadly there are several areas where we haven’t yet reached our [goals](mission.md), and where you can help:
+Broadly there are several areas where we haven’t yet reached our [goals](index.md), and where you can help:
 
  * At present, bootable container images must be built from a specific base image despite it being a goal to use standard base images.
 
